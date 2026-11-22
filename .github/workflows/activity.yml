@@ -25,7 +25,7 @@ jobs:
 
       - name: 🦑 Follow
         if: ${{ success() || failure() }}
-        uses: lowlighter/metrics@latest
+        uses: lowlighter/metrics@v3.34
         with:
           filename: images/follow.svg
           token: ${{ secrets.METRICS_TOKEN }}
@@ -41,7 +41,7 @@ jobs:
 
       - name: 🦑 Code Snippets Day
         if: ${{ success() || failure() }}
-        uses: lowlighter/metrics@latest
+        uses: lowlighter/metrics@v3.34
         with:
           filename: images/codeotd.svg
           base: ""
@@ -55,7 +55,7 @@ jobs:
 
       - name: 🦑 General
         if: ${{ success() || failure() }}
-        uses: lowlighter/metrics@latest
+        uses: lowlighter/metrics@v3.34
         with:
           filename: images/general.svg
           token: ${{ secrets.METRICS_TOKEN }}
@@ -78,7 +78,7 @@ jobs:
 
       - name: 🦑 GitHub Metrics
         if: ${{ success() || failure() }}
-        uses: lowlighter/metrics@latest
+        uses: lowlighter/metrics@v3.34
         with:
           filename: images/github-metrics.svg
           token: ${{ secrets.METRICS_TOKEN }}
@@ -100,7 +100,7 @@ jobs:
 
       - name: 🦑 Achievements
         if: ${{ success() || failure() }}
-        uses: lowlighter/metrics@latest
+        uses: lowlighter/metrics@v3.34
         with:
           filename: images/achievements.svg
           token: ${{ secrets.METRICS_TOKEN }}
@@ -115,7 +115,7 @@ jobs:
 
       # generates a snake game from a github user (<github_user_name>) contributions graph, output a svg animation at <svg_out_path>
       - name: generate snake.svg
-        uses: Platane/snk@master
+        uses: Platane/snk/svg-only@v3
         with:
           github_user_name: Zxce3
           svg_out_path: images/snake.svg
