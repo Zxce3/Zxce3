@@ -118,20 +118,22 @@ jobs:
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: Zxce3
-          svg_out_path: images/snake.svg
+          outputs: images/snake.svg
 
 
       - name: Push to github
         run: |
-          set +e
-          # Create metrics-renders branch if it doesn't exist
-          git checkout metrics-renders 2>/dev/null || git checkout -b metrics-renders
+          renders=$(mktemp -d)
+          # keep only what this run produced
+          git ls-files -z --modified --others --exclude-standard images | xargs -0 -r cp -t "$renders"
+          if [ -d /metrics_renders/images ]; then
+            sudo cp /metrics_renders/images/* "$renders"/
+          fi
+          git checkout -f -B metrics-renders origin/metrics-renders
+          sudo cp "$renders"/* images/
           git config user.name "Mandakara Sadewa"
           git config user.email mdswa@zxce3.net
-          # Move generated metrics files to images directory
-          if [ -d "/metrics_renders/images" ]; then
-            sudo mv -f /metrics_renders/images/* ./images/
-          fi
-          git add --all
-          git commit -sm "chore: push metrics" || echo "No changes to commit"
+          git add images
+          git diff --cached --quiet && exit 0
+          git commit -sm "chore: push metrics"
           git push origin metrics-renders

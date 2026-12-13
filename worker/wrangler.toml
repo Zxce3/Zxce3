@@ -1,0 +1,3 @@
+name = "readme-quotes"
+main = "quotes.js"
+compatibility_date = "2026-12-01"
