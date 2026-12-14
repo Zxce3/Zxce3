@@ -12,7 +12,7 @@ I build small, useful things for the web and the terminal, mostly with Svelte.
 ## Project lately
 
 <!-- lately:start -->
-- [suar-web](https://github.com/Zxce3/suar-web) - Website for Suar, the one-binary server monitor (vibecoded) · 13 Dec
+- [suar-web](https://github.com/Zxce3/suar-web) - Website for Suar, the one-binary server monitor (vibecoded) · 14 Dec
 - [simpeda](https://github.com/Zxce3/simpeda) - Self-hosted server monitoring in one PHP file: multi-server dashboard, history charts, service monitors, alerts and a public status page. Nezha-style, powered by PocketBase. · 12 Dec
 - [suar](https://github.com/Zxce3/suar) - One binary, every server in sight: self-hosted server monitoring, uptime checks and alerts, written in Rust (vibecoded) · 12 Dec
 - [portdeck](https://github.com/Zxce3/portdeck) - See and control every USB port on Ubuntu: Rust daemon, D-Bus + polkit, CLI and Tauri tray app with safety locks and auto-revert · 01 Dec
