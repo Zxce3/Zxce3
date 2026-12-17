@@ -12,6 +12,7 @@ I build small, useful things for the web and the terminal, mostly with Svelte.
 ## Project lately
 
 <!-- lately:start -->
+- [projector-cast](https://github.com/Zxce3/projector-cast) - Cast video, images and your live screen to AirPlay projectors from Linux. Rust CLI with a web remote. · 17 Dec
 - [suar](https://github.com/Zxce3/suar) - One binary, every server in sight: self-hosted server monitoring, uptime checks and alerts, written in Rust · 15 Dec
 - [suar-web](https://github.com/Zxce3/suar-web) - Website for Suar, the one-binary server monitor · 15 Dec
 - [simpeda](https://github.com/Zxce3/simpeda) - Self-hosted server monitoring in one PHP file: multi-server dashboard, history charts, service monitors, alerts and a public status page. Nezha-style, powered by PocketBase. · 12 Dec
@@ -21,10 +22,9 @@ I build small, useful things for the web and the terminal, mostly with Svelte.
 - [browswer-tab-tycoon](https://github.com/Zxce3/browswer-tab-tycoon) - Satirical idle game about managing browser tabs · 26 Nov
 - [block-blast-sv](https://github.com/Zxce3/block-blast-sv) - Block Blast puzzle clone built with SvelteKit and Tailwind CSS · 26 Nov
 - [polytopo-human](https://github.com/Zxce3/polytopo-human) - A reflective, choice-driven narrative game about how environment, upbringing and context shape who we become. 10 life stories across Indonesia, Southeast Asia and beyond, in Indonesian and English. · 22 Nov
-- [shadcn-sveltekit-landing-page](https://github.com/Zxce3/shadcn-sveltekit-landing-page) - New Design 🪄 Sveltekit + Shadcn + TypeScript + Tailwind. Landing page template ease-to-use · 22 Nov
 <!-- lately:end -->
 
 ## Tech Stack
 <!-- stack:start -->
-Svelte, TypeScript, JavaScript, PHP, Rust, Python, C, C#
+Svelte, TypeScript, JavaScript, Rust, PHP, Python, C, C#
 <!-- stack:end -->
