@@ -12,10 +12,10 @@ I build small, useful things for the web and the terminal, mostly with Svelte.
 ## Project lately
 
 <!-- lately:start -->
+- [simpeda](https://github.com/Zxce3/simpeda) - Self-hosted server monitoring in one PHP file: multi-server dashboard, history charts, service monitors, alerts and a public status page. Nezha-style, powered by PocketBase. · 19 Dec
+- [suar](https://github.com/Zxce3/suar) - One binary, every server in sight: self-hosted server monitoring, uptime checks and alerts, written in Rust · 19 Dec
 - [projector-cast](https://github.com/Zxce3/projector-cast) - Cast video, images and your live screen to AirPlay projectors from Linux. Rust CLI with a web remote. · 18 Dec
-- [suar](https://github.com/Zxce3/suar) - One binary, every server in sight: self-hosted server monitoring, uptime checks and alerts, written in Rust · 15 Dec
 - [suar-web](https://github.com/Zxce3/suar-web) - Website for Suar, the one-binary server monitor · 15 Dec
-- [simpeda](https://github.com/Zxce3/simpeda) - Self-hosted server monitoring in one PHP file: multi-server dashboard, history charts, service monitors, alerts and a public status page. Nezha-style, powered by PocketBase. · 12 Dec
 - [portdeck](https://github.com/Zxce3/portdeck) - See and control every USB port on Ubuntu: Rust daemon, D-Bus + polkit, CLI and Tauri tray app with safety locks and auto-revert · 01 Dec
 - [pixel-game-sveltekit](https://github.com/Zxce3/pixel-game-sveltekit) - Terrain Explorer: pixel-art exploration game with seeded islands, built with SvelteKit and Web Workers · 27 Nov
 - [path-finder-game](https://github.com/Zxce3/path-finder-game) - inspired by https://codepen.io/blazicke/pen/MEvZRR · 27 Nov
