@@ -12,10 +12,10 @@ I build small, useful things for the web and the terminal, mostly with Svelte.
 ## Project lately
 
 <!-- lately:start -->
+- [projector-cast](https://github.com/Zxce3/projector-cast) - Cast video, images and your live screen to AirPlay projectors from Linux. Rust CLI with a web remote. · 30 Dec
 - [simpeda](https://github.com/Zxce3/simpeda) - Self-hosted server monitoring in one PHP file: multi-server dashboard, history charts, service monitors, alerts and a public status page. Nezha-style, powered by PocketBase. · 26 Dec
 - [pitung-dina](https://github.com/Zxce3/pitung-dina) - Comic-style visual novel about the seven nights of prayer after a death · 26 Dec
 - [suar](https://github.com/Zxce3/suar) - One binary, every server in sight: self-hosted server monitoring, uptime checks and alerts, written in Rust · 26 Dec
-- [projector-cast](https://github.com/Zxce3/projector-cast) - Cast video, images and your live screen to AirPlay projectors from Linux. Rust CLI with a web remote. · 18 Dec
 - [suar-web](https://github.com/Zxce3/suar-web) - Website for Suar, the one-binary server monitor · 15 Dec
 - [portdeck](https://github.com/Zxce3/portdeck) - See and control every USB port on Ubuntu: Rust daemon, D-Bus + polkit, CLI and Tauri tray app with safety locks and auto-revert · 01 Dec
 - [pixel-game-sveltekit](https://github.com/Zxce3/pixel-game-sveltekit) - Terrain Explorer: pixel-art exploration game with seeded islands, built with SvelteKit and Web Workers · 27 Nov
