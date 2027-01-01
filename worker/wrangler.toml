@@ -7,4 +7,4 @@ compatibility_date = "2026-12-01"
 enabled = true
 
 # Secret, for the room's GitHub log: wrangler secret put GITHUB_TOKEN
-# Use a classic token with no scopes. Private work then shows up as anonymous counts only.
+# A fine-grained, read-only token (Metadata, all repositories) is enough. Private work is only ever drawn as counts.

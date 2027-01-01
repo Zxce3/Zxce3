@@ -2,7 +2,7 @@
 
 I build small, useful things for the web and the terminal, mostly with Svelte.
 
-[![Memet's desk in Yogyakarta: a laptop tailing GitHub activity, with the current weather outside the window](images/room.svg)](https://zxce3.net)
+[![Memet's desk in Yogyakarta: a laptop tailing GitHub activity, with the current weather outside the window](https://readme-quotes.zxce3.workers.dev/room.svg)](https://zxce3.net)
 
 ![A random programming quote](https://readme-quotes.zxce3.workers.dev)
 ![My last year of contributions as a 3D skyline](images/city.svg)
