@@ -1,3 +1,10 @@
 name = "readme-quotes"
-main = "quotes.js"
+main = "index.js"
 compatibility_date = "2026-12-01"
+
+# Serves /room.svg from cache between redraws. Quotes send no-store, so they still change every view.
+[cache]
+enabled = true
+
+# Secret, for the room's GitHub log: wrangler secret put GITHUB_TOKEN
+# Use a classic token with no scopes. Private work then shows up as anonymous counts only.
